@@ -1,1 +1,1 @@
-For updates contact [Contact](Home#contact)
+For updates [contact](Home#contact)
