@@ -17,7 +17,7 @@ EDA is a software design pattern that allows systems to detect, process, manage,
 >  [Publisher]()  
 >  [Subscriber]()  
 >  
->  **Further Reference**
+>  **Further Reference**  
 >  [https://www.confluent.io/learn/event-driven-architecture/]()  
 >  [https://www.thoughtworks.com/en-au/insights/decoder/e/event-driven-architecture]()
 >  [https://aws.amazon.com/event-driven-architecture/]()
