@@ -1,1 +1,0 @@
-For updates [contact us.](Home#contact)
