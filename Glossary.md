@@ -28,7 +28,7 @@ Aggregate is a pattern in Domain-Driven Design. A DDD aggregate is a cluster of 
 # D
 ## DDD - Domain Driven Design
 DDD is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
-> <details open>
+> <details close>
 >  <summary>Additional Info</summary>
 >  <p><br>
 >  A particularly important part of DDD is the notion of Strategic Design - how to organize large domains into a network of Bounded Contexts.
@@ -46,7 +46,7 @@ DDD is an approach to software development that centers the development on progr
 # E
 ## EDA - Event Driven Architecture
 EDA is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
-> <details open>
+> <details close>
 >  <summary>Additional Info</summary>
 >  <p><br>
 >  Event-driven architecture (EDA) describes a way of building your business applications so that business events trigger actions within the systems. 
@@ -67,7 +67,7 @@ EDA is a software design pattern that allows systems to detect, process, manage,
 
 ## Event Sourcing
 Event sourcing persists the state of a business entity such an Order or a Customer as a sequence of state-changing events.
-> <details open>
+> <details close>
 >  <summary>Additional Info</summary>
 >  <p>
 >  
