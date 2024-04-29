@@ -25,6 +25,22 @@ Aggregate is a pattern in Domain-Driven Design. A DDD aggregate is a cluster of 
 >  </p>
 > </details>
 
+# B
+## Bounded Contexts
+Bounded Context is a central pattern in Domain-Driven Design. It is the focus of DDD's strategic design section which is all about dealing with large models and teams. DDD deals with large models by dividing them into different Bounded Contexts and being explicit about their interrelationships.
+> <details close>
+>  <summary>Additional Info</summary>
+>  <p>
+>  
+>  **Related**  
+>  [Domain Driven Design](#ddd---domain-driven-design)  
+>  
+>  **Further Reference**  
+>  [https://martinfowler.com/bliki/BoundedContext.html]()  
+>  
+>  </p>
+>  </details>
+
 # D
 ## DDD - Domain Driven Design
 DDD is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
@@ -35,7 +51,7 @@ DDD is an approach to software development that centers the development on progr
 >  
 >  **Related**  
 >  [Aggregates](#aggregate)  
->  [Bounded Contexts]()  
+>  [Bounded Contexts](#bounded-contexts)  
 >  
 >  **Further Reference**  
 >  [https://martinfowler.com/bliki/DomainDrivenDesign.html]()  
