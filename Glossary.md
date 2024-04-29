@@ -4,8 +4,7 @@
 
 # D
 ## DDD
-### Domain Driven Design 
-Domain-Driven Design is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
+**Domain Driven Design** is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
 > <details open>
 >  <summary>Additional Info</summary>
 >  <p><br>
@@ -23,8 +22,7 @@ Domain-Driven Design is an approach to software development that centers the dev
 
 # E
 ## EDA
-### Event Driven Architecture
-EDA is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
+**Event Driven Architecture** EDA is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
 > <details open>
 >  <summary>Additional Info</summary>
 >  <p><br>
@@ -45,7 +43,7 @@ EDA is a software design pattern that allows systems to detect, process, manage,
 >  </details>
 
 ## Event Sourcing
-Event sourcing persists the state of a business entity such an Order or a Customer as a sequence of state-changing events
+Event sourcing persists the state of a business entity such an Order or a Customer as a sequence of state-changing events.
 > <details open>
 >  <summary>Additional Info</summary>
 >  <p>
