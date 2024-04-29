@@ -2,6 +2,29 @@
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
+# A 
+### Aggregate
+Aggregate is a pattern in Domain-Driven Design. A DDD aggregate is a cluster of domain objects that can be treated as a single unit.
+
+> <details open>
+>  <summary>Additional Info</summary>
+>  <p><br>
+>  An example may be an order and its line-items, these will be separate objects, but it's useful to treat the order (together with its line items) as a single aggregate.
+> 
+>  An aggregate will have one of its component objects be the aggregate root. Any references from outside the aggregate should only go to the aggregate root. The root can thus ensure the integrity of the aggregate as a whole.
+>
+>  Aggregates are the basic element of transfer of data storage - you request to load or save whole aggregates. Transactions should not cross aggregate boundaries.
+>  
+>  **Related**  
+>  [Domain Driven Design](#ddd---domain-driven-design)  
+>  [Bounded Contexts]()  
+>  
+>  **Further Reference**  
+>  [https://martinfowler.com/bliki/DDD_Aggregate.html]()  
+>  
+>  </p>
+> </details>
+
 # D
 ## DDD - Domain Driven Design
 DDD is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
@@ -11,7 +34,7 @@ DDD is an approach to software development that centers the development on progr
 >  A particularly important part of DDD is the notion of Strategic Design - how to organize large domains into a network of Bounded Contexts.
 >  
 >  **Related**  
->  [Aggregates]()  
+>  [Aggregates](#aggregate)  
 >  [Bounded Contexts]()  
 >  
 >  **Further Reference**  
