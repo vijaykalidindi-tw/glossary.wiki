@@ -1,4 +1,3 @@
-# Glossary 
 This page is created to get business teams, techinical teams & new joiners to a common ground. This serves as a tool to reduce assumptions and avoid misinterpretations of documents or discussions. 
 
 How to update?
