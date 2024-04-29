@@ -43,12 +43,19 @@ EDA is a software design pattern that allows systems to detect, process, manage,
 >  
 >  </p>
 >  </details>
+
 ## Event Sourcing
 Event sourcing persists the state of a business entity such an Order or a Customer as a sequence of state-changing events
-#### Related
-[Event Store]()  
-
-#### Further Reference
-
-[https://microservices.io/patterns/data/event-sourcing.html]()  
+> <details open>
+>  <summary>Additional Info</summary>
+>  <p><br>
+>  
+>  **Related**  
+>  [Event Store]()  
+>  
+>  **Further Reference**  
+>  [https://microservices.io/patterns/data/event-sourcing.html]()  
+>  
+>  </p>
+>  </details>
 
