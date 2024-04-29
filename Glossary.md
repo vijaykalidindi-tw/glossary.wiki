@@ -2,6 +2,25 @@
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
+# D
+## DDD
+### Domain Driven Design
+Domain-Driven Design is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
+> <details open>
+>  <summary>Additional Info</summary>
+>  <p><br>
+>  A particularly important part of DDD is the notion of Strategic Design - how to organize large domains into a network of Bounded Contexts.
+>  
+>  **Related**  
+>  [Aggregates]()  
+>  [Bounded Contexts]()  
+>  
+>  **Further Reference**  
+>  [https://martinfowler.com/bliki/DomainDrivenDesign.html]()  
+>  
+>  </p>
+>  </details>
+
 # E
 ## EDA
 ### Event Driven Architecture
