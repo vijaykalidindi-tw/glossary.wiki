@@ -4,7 +4,7 @@
 
 # D
 ## DDD - Domain Driven Design
-**Domain Driven Design** is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
+DDD is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
 > <details open>
 >  <summary>Additional Info</summary>
 >  <p><br>
@@ -22,7 +22,7 @@
 
 # E
 ## EDA - Event Driven Architecture
-**Event Driven Architecture** is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
+EDA is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
 > <details open>
 >  <summary>Additional Info</summary>
 >  <p><br>
