@@ -3,7 +3,7 @@
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
 # D
-## DDD
+## DDD - Domain Driven Design
 **Domain Driven Design** is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain. 
 > <details open>
 >  <summary>Additional Info</summary>
@@ -21,8 +21,8 @@
 >  </details>
 
 # E
-## EDA
-**Event Driven Architecture** EDA is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
+## EDA - Event Driven Architecture
+**Event Driven Architecture** is a software design pattern that allows systems to detect, process, manage, and react to real-time events as they happen. 
 > <details open>
 >  <summary>Additional Info</summary>
 >  <p><br>
