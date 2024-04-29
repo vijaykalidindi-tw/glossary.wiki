@@ -48,7 +48,7 @@ EDA is a software design pattern that allows systems to detect, process, manage,
 Event sourcing persists the state of a business entity such an Order or a Customer as a sequence of state-changing events
 > <details open>
 >  <summary>Additional Info</summary>
->  <p><br>
+>  <p>
 >  
 >  **Related**  
 >  [Event Store]()  
