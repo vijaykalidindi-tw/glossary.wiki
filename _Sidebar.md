@@ -1,1 +1,1 @@
-[E](Glossary.md#e)
+[E](Home/e)
