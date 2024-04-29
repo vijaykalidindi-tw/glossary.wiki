@@ -12,7 +12,7 @@ EDA is a software design pattern that allows systems to detect, process, manage,
 >  Event-driven architecture (EDA) describes a way of building your business applications so that business events trigger actions within the systems. 
 >  For instance, an event could be the change of a shipping address in one system which is then automatically cascaded to all interested services.
 >  
->  **Related**
+>  **Related**  
 >  [Event Store]()  
 >  [Publisher]()  
 >  [Subscriber]()  
